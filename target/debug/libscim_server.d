@@ -1,0 +1,1 @@
+/Users/vlade/Atelier/simplee/scim-server/target/debug/libscim_server.rlib: /Users/vlade/Atelier/simplee/scim-server/src/handlers.rs /Users/vlade/Atelier/simplee/scim-server/src/lib.rs /Users/vlade/Atelier/simplee/scim-server/src/models.rs /Users/vlade/Atelier/simplee/scim-server/src/service.rs
